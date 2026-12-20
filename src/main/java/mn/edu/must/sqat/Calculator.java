@@ -17,9 +17,23 @@ public final class Calculator {
     public int subtract(int a, int b) {
         return a - b;
     }
+     public int multiply(int a, int b) {
+        return a * b;
+    }
 
-    // TODO (PR #1): multiply(int a, int b) нэмэх
+    /**
+     * Бүхэл хуваалт (Java-ийн дүрмээр тэг рүү таслагдана).
+     *
+     * <p>Анхаар: {@code Integer.MIN_VALUE / -1} нь int overflow болж
+     * {@code Integer.MIN_VALUE} буцаана (exception шидэхгүй).</p>
+     *
+     * @throws IllegalArgumentException b == 0 үед
+     */
+    public int divide(int a, int b) {
+        if (b == 0) {
+            throw new IllegalArgumentException("0-д хуваах боломжгүй");
+        }
+        return a / b;
+    }
 
-    // TODO (PR #1): divide(int a, int b) нэмэх
-    //   - b == 0 үед IllegalArgumentException("0-д хуваах боломжгүй") шидэх
 }
