@@ -24,6 +24,9 @@ public final class Calculator {
     /**
      * Бүхэл хуваалт (Java-ийн дүрмээр тэг рүү таслагдана).
      *
+     * <p>Анхаар: {@code Integer.MIN_VALUE / -1} нь int overflow болж
+     * {@code Integer.MIN_VALUE} буцаана (exception шидэхгүй).</p>
+     *
      * @throws IllegalArgumentException b == 0 үед
      */
     public int divide(int a, int b) {
